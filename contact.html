@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+  <div class="grid-container">
+    
+    <!-- NAVBAR -->
+    <div class="navbar">
+      <a class="logo" href="#">MY PORTFOLIO</a>
+
+      <!-- Hamburger Menu Icon -->
+      <div class="menu-toggle" id="menu-toggle">
+        ☰
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="contact.html">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <!-- MAIN SECTION -->
+    <div class="main-section">
+      <div class="profile-pic">
+        <img src="blando.jpg" alt="Profile Picture">
+      </div>
+      <div class="profile-info">
+        <h2>Hi! I’m Ferdinand Blando</h2>
+        <h3>You can contact me:</h3>
+        <h3><a href="https://mail.google.com/mail/u/0/#inbox?compose=new"> Email: ckate042005@gmail.com</a></h3>
+      <h3> <a href = "https://web.facebook.com/ckate123"> Facebook: Blando Ferdinand</a></h3>
+      <h3> Contact Number : 09924820923 DITO / 09064510963 GLOBE</h3>
+    
+        <p>“Thank you for your time and have a Good Day!!”</p>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // Toggle Menu for Mobile
+    const toggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

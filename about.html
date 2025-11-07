@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+  <div class="grid-container">
+    
+    <!-- NAVBAR -->
+    <div class="navbar">
+      <a class="logo" href="#">MY PORTFOLIO</a>
+
+      <!-- Hamburger Menu Icon -->
+      <div class="menu-toggle" id="menu-toggle">
+        ☰
+      </div>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="about.html">ABOUT</a></li>
+        <li><a href="contact.html">CONTACT US</a></li>
+      </ul>
+    </div>
+
+    <!-- MAIN SECTION -->
+    <div class="main-section">
+      <div class="profile-pic">
+        <img src="blando.jpg" alt="Profile Picture">
+      </div>
+      <div class="profile-info">
+        <h2>Hi! I’m Ferdinand Blando</h2>
+        <h3>BSINT 3rd Year Student , Currently studying at Negros Oriental State University Bais Campus</h3>
+        <h3> I am currently 20 years old and is residing at</h3>
+        <h3> Purok 2 Sundoan , Manjuyod Negros Oriental</h3>
+        <h3> My motto in life is</h3>
+        <p>“Grow through what you go through”</p>
+
+      </div>
+    </div>
+
+  </div>
+
+  <script>
+    // Toggle Menu for Mobile
+    const toggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+
+    toggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
